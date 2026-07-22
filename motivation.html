@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="会社の特徴と自分の経験をつなぎ、下書きをつくるための演習用ツールです。">
+<title>志望動機サポート｜株式会社ノースフューチャー</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="training-banner">このWebサイトは授業演習用に作成した架空の企業サイトです。実在する企業・求人とは関係ありません。</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="株式会社ノースフューチャー ホーム">
+      <span class="logo-mark">NF</span>
+      <span class="logo-copy">株式会社ノースフューチャー<small>NORTH FUTURE</small></span>
+    </a>
+    <button class="mobile-toggle" aria-expanded="false" type="button">メニュー</button>
+    <nav class="main-nav" aria-label="メインナビゲーション">
+      
+        <div class="nav-group">
+          <button class="nav-toggle" type="button">会社を知る<span aria-hidden="true">⌄</span></button>
+          <div class="dropdown"><a href="company.html">会社概要</a><a href="mission.html">理念・価値観</a><a href="numbers.html">数字で見る</a></div>
+        </div>
+        <div class="nav-group">
+          <button class="nav-toggle" type="button">事業を知る<span aria-hidden="true">⌄</span></button>
+          <div class="dropdown"><a href="business.html">事業一覧</a><a href="enterprise.html">エンタープライズSI</a><a href="products.html">自社プロダクト</a><a href="nearshore.html">札幌ニアショア</a><a href="cloud-ai.html">クラウド・AI・データ</a><a href="web-creative.html">Web・クリエイティブ</a><a href="regional-dx.html">地域共創DX</a></div>
+        </div>
+        <div class="nav-group">
+          <button class="nav-toggle" type="button">働く環境<span aria-hidden="true">⌄</span></button>
+          <div class="dropdown"><a href="departments.html">部門・職種</a><a href="people.html">社員インタビュー</a><a href="culture.html">制度・カルチャー</a><a href="training.html">教育・研修</a></div>
+        </div>
+        <div class="nav-group">
+          <button class="nav-toggle" type="button">採用情報<span aria-hidden="true">⌄</span></button>
+          <div class="dropdown"><a href="recruit.html">2028年卒 募集要項</a><a href="jobs.html">職種一覧</a><a href="selection.html">選考フロー</a><a href="faq.html">よくある質問</a><a href="motivation.html">志望動機サポート</a></div>
+        </div>
+      <a class="nav-link" href="sitemap.html">サイトマップ</a>
+    </nav>
+    <a class="header-cta" href="contact.html">お問い合わせ</a>
+  </div>
+</header>
+
+<div class="breadcrumb"><a href="index.html">ホーム</a> &gt; <a href="recruit.html">採用情報</a> &gt; 志望動機サポート</div>
+<main id="main">
+<section class="hero ">
+  <div class="hero-inner">
+    <span class="eyebrow">NORTH FUTURE</span>
+    <h1>志望動機サポート</h1>
+    <p>会社の特徴と自分の経験をつなぎ、下書きをつくるための演習用ツールです。</p>
+  </div>
+</section>
+
+<section class="section"><div class="container">
+<div class="grid grid-2">
+<div class="card">
+<h2 class="mt-0">3つ選んで下書きを生成</h2>
+<div class="field"><label for="interest">興味のある事業</label><select id="interest">
+<option value="enterprise">エンタープライズSI</option><option value="product">自社プロダクト</option><option value="nearshore">札幌ニアショア</option><option value="data">クラウド・AI・データ</option><option value="web">Web・クリエイティブ</option><option value="regional">地域共創DX</option>
+</select></div>
+<div class="field mt-2"><label for="strength">自分の強み</label><select id="strength">
+<option value="learn">学び続ける力</option><option value="team">チームで協力する力</option><option value="improve">改善する力</option><option value="communicate">分かりやすく伝える力</option><option value="create">利用者視点でものをつくる力</option>
+</select></div>
+<div class="field mt-2"><label for="style">入社後の方向性</label><select id="style">
+<option value="local">北海道で全国の仕事に挑戦</option><option value="upstream">企画・要件整理から関わる</option><option value="craft">技術と品質を磨く</option><option value="grow">複数分野を経験して適性を広げる</option>
+</select></div>
+<button id="generateMotivation" class="btn btn-primary mt-2" type="button">下書きを生成</button>
+</div>
+<div>
+<h2>生成結果</h2><div id="motivationResult" class="generated">左の項目を選び、「下書きを生成」を押してください。</div>
+</div></div>
+<div class="note"><strong>提出前の修正：</strong> 学校の授業、作品制作、アルバイト、部活動などから具体的な場面を一つ加えます。「魅力を感じた」だけでなく、その理由と入社後の行動を書きます。</div>
+</div></section>
+<section class="section alt"><div class="container"><h2>志望動機の基本構成</h2>
+<div class="grid grid-4">
+<article class="card"><h3>1. 結論</h3><p>どの事業・価値観・働き方に惹かれたか。</p></article><article class="card"><h3>2. 根拠</h3><p>その魅力を選んだ理由となる自分の経験。</p></article><article class="card"><h3>3. 接点</h3><p>経験で得た力を、どの仕事で活かすか。</p></article><article class="card"><h3>4. 将来</h3><p>入社後に学び、実現したいこと。</p></article>
+</div></div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <h3>株式会社ノースフューチャー</h3>
+        <p>北の発想とテクノロジーで、企業と地域の未来をつくる架空のIT企業です。</p>
+        <p>採用窓口：dummy@sapporo-mirai.ac.jp<br>札幌本社：011-231-7085<br>東京支社：03-0000-0000</p>
+      </div>
+      <div>
+        <h4>会社情報</h4>
+        <a href="company.html">会社概要</a><a href="mission.html">理念・価値観</a><a href="numbers.html">数字で見る</a>
+      </div>
+      <div>
+        <h4>事業・仕事</h4>
+        <a href="business.html">事業一覧</a><a href="departments.html">部門・職種</a><a href="people.html">社員インタビュー</a>
+      </div>
+      <div>
+        <h4>採用情報</h4>
+        <a href="recruit.html">募集要項</a><a href="jobs.html">職種一覧</a><a href="motivation.html">志望動機サポート</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2028 North Future Co., Ltd. Fictional training material.</span>
+      <span><a href="sitemap.html">サイトマップ</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
