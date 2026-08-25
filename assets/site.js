@@ -23,4 +23,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  const copyButton = document.querySelector("[data-copy-email]");
+  const emailAddress = document.querySelector("[data-email-address]");
+  const copyStatus = document.querySelector("[data-copy-status]");
+  if (copyButton && emailAddress && copyStatus) {
+    copyButton.addEventListener("click", async () => {
+      const email = emailAddress.textContent.trim();
+      try {
+        await navigator.clipboard.writeText(email);
+        copyStatus.textContent = "メールアドレスをコピーしました。";
+      } catch (error) {
+        copyStatus.textContent = "自動コピーできませんでした。アドレスを選択してコピーしてください。";
+      }
+    });
+  }
+
 });
