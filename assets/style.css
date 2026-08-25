@@ -155,11 +155,11 @@ button,input,select,textarea{font:inherit}
   border-left:5px solid var(--teal);background:#f1fbfc;border-radius:0 14px 14px 0;
   padding:18px 20px;margin:22px 0;
 }
-.motivation-box{
+.fit-box{
   border:2px solid rgba(0,153,167,.25);background:linear-gradient(135deg,#f7ffff,#eef8ff);
   border-radius:20px;padding:26px;
 }
-.motivation-box h3{margin-top:0}
+.fit-box h3{margin-top:0}
 .angle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .angle{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px}
 .timeline{display:grid;gap:14px}
@@ -198,15 +198,6 @@ button,input,select,textarea{font:inherit}
 .job-meta{display:flex;gap:8px;flex-wrap:wrap;margin:.7rem 0}
 .job-meta span{background:var(--sky);color:var(--blue);font-size:.78rem;border-radius:999px;padding:.25rem .6rem;font-weight:800}
 
-.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.field label{display:block;font-weight:800;color:var(--navy);margin-bottom:6px}
-.field select,.field input,.field textarea{
-  width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;color:var(--ink)
-}
-.field textarea{min-height:140px;resize:vertical}
-.generated{
-  white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;min-height:180px
-}
 details{border:1px solid var(--line);border-radius:14px;padding:0 18px;background:#fff}
 details+details{margin-top:10px}
 summary{cursor:pointer;font-weight:800;color:var(--navy);padding:16px 0}
@@ -300,7 +291,7 @@ details p{color:var(--muted);padding-bottom:16px;margin:0}
 @media(max-width:680px){
   .section{padding:58px 18px}
   .hero-inner{padding:62px 18px 56px}
-  .grid-2,.grid-3,.grid-4,.stats,.form-grid,.flyer-grid,.angle-grid,.fact-grid,.process-grid,.resource-links,.interview-slots{grid-template-columns:1fr}
+  .grid-2,.grid-3,.grid-4,.stats,.angle-grid,.fact-grid,.process-grid,.resource-links{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr}
   .footer-bottom{display:block}
   .info-table th,.info-table td{display:block;width:100%}
