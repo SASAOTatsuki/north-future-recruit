@@ -368,7 +368,6 @@ details p { margin: 0; padding-bottom: 15px; color: var(--muted); }
 .copy-email { margin-top: 13px; padding: 8px 12px; background: #fff; border: 1px solid #fff; color: var(--navy); cursor: pointer; font-size: .82rem; font-weight: 800; }
 .copy-email:hover { background: #dff3f3; }
 .copy-status { min-height: 1.5em; margin: 8px 0 0; color: #a9e4df; font-size: .8rem; }
-.mail-template { margin: 0; padding: 20px; overflow: auto; background: #f0f4f7; border: 1px solid var(--line); color: #26384b; font-family: "Yu Gothic UI", Meiryo, sans-serif; font-size: .87rem; line-height: 1.75; white-space: pre-wrap; }
 .application-check { counter-reset: app-step; display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .application-check li { counter-increment: app-step; display: grid; grid-template-columns: 64px 1fr; border-bottom: 1px solid var(--line); }
 .application-check li::before { content: counter(app-step, decimal-leading-zero); display: grid; place-items: center; background: var(--navy); color: #fff; font-weight: 800; }
